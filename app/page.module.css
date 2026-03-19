@@ -180,6 +180,10 @@
     align-items: center;
 }
 
+.gridItem:hover {
+    background: linear-gradient(rgb(153, 153, 249), rgb(116, 116, 209));
+}
+
 .imageVisible {
     position: absolute;
     width: 100%;
