@@ -1,9 +1,10 @@
 .main {
-    margin-top: 1rem;
-    margin-bottom: 5rem;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
     min-height: 100vh;
     /* height: 100%; */
     width: 100%;
+    /* background: linear-gradient(rgb(252, 250, 86), rgb(247, 245, 151)); */
     background: linear-gradient(lightgreen, rgb(179, 247, 179));
 
     display: flex;
@@ -136,8 +137,9 @@
     margin-bottom: 1rem;
     font-size: 7rem;
     color: rgb(249, 180, 6);
-    /* color: rgb(116, 116, 209); */
+    color: rgb(10, 108, 31);
     text-shadow: 5px 5px 5px black;
+    /* text-shadow: 5px 5px 5px rgb(249, 180, 6); */
     text-align: center;
     font-weight: 700;
 }
