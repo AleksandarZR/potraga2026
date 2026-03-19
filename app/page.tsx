@@ -3,14 +3,14 @@
 import Image from "next/image";
 import styles from "./page.module.css";
 import { numbers } from "../data/mocks";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import Number from "../components/number";
 
 interface FieldState {
     id: number;
     isAnswerCorrect: boolean;
 }
-var localStorageState = new Array<FieldState>();
+var localStorageStatePotraga26 = new Array<FieldState>();
 
 export default function Home() {
     const [popUpVisible, setPopUpVisible] = useState(false);
@@ -21,6 +21,7 @@ export default function Home() {
     const [dummy, setDummy] = useState("");
     const [arrayState, setArrayState] = useState(null);
     const [numbersArray, setNumbersArray] = useState(numbers);
+    const inputRef = useRef<HTMLInputElement>(null);
 
     useEffect(() => {
         console.log("Initialize called");
@@ -30,12 +31,18 @@ export default function Home() {
         if (arrayState === null) {
             localStorageSetState();
         } else {
-            localStorageState = arrayState;
+            localStorageStatePotraga26 = arrayState;
             updateNumbers();
         }
         // Setting dummy only to assure that render will be called after each refresh
         setDummy("tandara");
     }, []);
+
+    useEffect(() => {
+        if (popUpVisible) {
+            inputRef.current?.focus();
+        }
+    }, [popUpVisible]);
 
     const numberClicked = (id: number, question: string) => {
         console.log("Number clicked: " + id);
@@ -93,7 +100,7 @@ export default function Home() {
     };
 
     const localStorageSetState = () => {
-        localStorageState = [];
+        localStorageStatePotraga26 = [];
         setDummy("");
 
         for (let i = 0; i < numbers.length; i++) {
@@ -101,14 +108,14 @@ export default function Home() {
                 id: numbers[i].id,
                 isAnswerCorrect: numbers[i].isAnswerCorrect,
             };
-            localStorageState.push(fieldState);
+            localStorageStatePotraga26.push(fieldState);
         }
 
-        localStorage.setItem("localStorageState", JSON.stringify(localStorageState));
+        localStorage.setItem("localStorageStatePotraga26", JSON.stringify(localStorageStatePotraga26));
     };
 
     function localStorageGetState(): Array<FieldState> | null {
-        let stringArray = localStorage.getItem("localStorageState") || null;
+        let stringArray = localStorage.getItem("localStorageStatePotraga26") || null;
         console.log("strArr: " + stringArray);
         let fieldArray: Array<FieldState> | null;
         setDummy("");
@@ -123,8 +130,8 @@ export default function Home() {
 
     const updateNumbers = () => {
         for (let i = 0; i < numbers.length; i++) {
-            if (localStorageState[i] !== undefined && localStorageState[i] !== null) {
-                numbers[i].isAnswerCorrect = localStorageState[i].isAnswerCorrect;
+            if (localStorageStatePotraga26[i] !== undefined && localStorageStatePotraga26[i] !== null) {
+                numbers[i].isAnswerCorrect = localStorageStatePotraga26[i].isAnswerCorrect;
             } else {
                 numbers[i].isAnswerCorrect = false;
             }
@@ -134,8 +141,8 @@ export default function Home() {
     };
 
     const buttonResetClickedEventHandler = () => {
-        for (let i = 0; i < localStorageState.length; i++) {
-            localStorageState[i].isAnswerCorrect = false;
+        for (let i = 0; i < localStorageStatePotraga26.length; i++) {
+            localStorageStatePotraga26[i].isAnswerCorrect = false;
         }
 
         updateNumbers();
@@ -153,6 +160,9 @@ export default function Home() {
             >
                 <div className={styles.question}>{question}</div>
                 <input
+                    ref={inputRef}
+                    type='Text'
+                    autoFocus
                     className={styles.answer}
                     tabIndex={0}
                     value={answer}

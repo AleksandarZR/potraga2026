@@ -281,6 +281,10 @@
     .imageNumber {
         font-size: 10vw;
     }
+
+    .hiddenAnswer {
+        font-size: 4.5vw;
+    }
 }
 
 @media(max-width: 900px) {
@@ -369,6 +373,10 @@
 
     .answer {
         /* font-size: 0.8rem; */
+    }
+
+    .hiddenAnswer {
+        font-size: 15vw;
     }
 
     .button {
