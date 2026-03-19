@@ -8,7 +8,7 @@
 
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: start;
     align-items: center;
 }
 
@@ -76,8 +76,8 @@
 
 /* -------------------------------------------------------------------HEADER--------------------------------------------------------------------- */
 .headerContainer {
+    margin-bottom: 1rem;
     width: 100%;
-
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -93,31 +93,22 @@
     align-items: center;
 }
 
-.cupcake {
-    width: 4.5rem;
-    height: 4.5rem;
+.headerIcon {
+    width: 10rem;
+    height: 10rem;
     transition: transform 0.5s;
 }
 
-.cupcake:hover {
-    transform: rotate(360deg);
-}
-
-.cupcake2 {
-    width: 5rem;
-    height: 5rem;
-    transition: transform 0.5s;
-}
-
-.cupcake2:hover {
+.headerIcon:hover {
     transform: rotate(360deg);
 }
 
 .headline {
-    padding: 2rem;
+    padding: 1rem;
     color: rgb(249, 180, 6);
-    font-size: 3rem;
-    text-shadow: 2px 2px 2px black;
+    /* color: rgb(116, 116, 209); */
+    font-size: 5rem;
+    text-shadow: 5px 5px 5px black;
     text-align: center;
 }
 
@@ -141,6 +132,16 @@
     padding-left: 1rem; */
 }
 
+.headerYear {
+    margin-bottom: 1rem;
+    font-size: 7rem;
+    color: rgb(249, 180, 6);
+    /* color: rgb(116, 116, 209); */
+    text-shadow: 5px 5px 5px black;
+    text-align: center;
+    font-weight: 700;
+}
+
 /* -------------------------------------------------------------GRID WITH NUMBERS--------------------------------------------------------------------- */
 .grid {
     margin-top: 3rem;
@@ -154,8 +155,8 @@
     grid-template-rows: auto;
     justify-items: center;
     align-items: center;
-    column-gap: 1rem;
-    row-gap: 1rem;
+    column-gap: 3rem;
+    row-gap: 3rem;
 }
 
 .gridItem {
@@ -166,7 +167,7 @@
     padding-top: 50%;
     padding-bottom: 50%;
     border-radius: 15px;
-    box-shadow: 7px 7px 10px black;
+    box-shadow: 10px 10px 20px black;
     background: linear-gradient(rgb(116, 116, 209), rgb(153, 153, 249));
     cursor: pointer;
     position: relative;
@@ -193,7 +194,7 @@
     font-size: 5vw;
     font-weight: 700;
     color: goldenrod;
-    text-shadow: 2px 2px 5px black;
+    text-shadow: 5px 5px 10px black;
 }
 
 .hiddenAnswer {
@@ -201,7 +202,7 @@
     font-size: 2vw;
     font-weight: 700;
     color: goldenrod;
-    text-shadow: 2px 2px 5px black;
+    text-shadow: 5px 5px 10px black;
     text-align: center;
 }
 
@@ -218,15 +219,18 @@
 
 .resetButton {
     margin: 1rem;
-    padding: 0.5rem;
+    margin-top: 10rem;
+    padding: 1rem;
+    /* width: 120px; */
     min-width: 61px;
+    font-size: 3rem;
     border-radius: 5px;
     text-align: center;
-    text-shadow: 1px 1px 2px black;
+    text-shadow: 2px 2px 2px black;
     box-shadow: 5px 5px 7px black;
     font-weight: 700;
     color: rgb(249, 180, 6);
-    background-color: darkgrey;
+    background-color: darkgray;
     cursor: pointer;
 }
 

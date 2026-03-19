@@ -49,7 +49,7 @@ export default function Home() {
         }
 
         if (id > 1) {
-            for (let i = 0; i < id-1; i++) {
+            for (let i = 0; i < id - 1; i++) {
                 console.log(array[i]);
 
                 if (array[i].isAnswerCorrect === false) {
@@ -119,7 +119,7 @@ export default function Home() {
             fieldArray = null;
         }
         return fieldArray;
-    };
+    }
 
     const updateNumbers = () => {
         for (let i = 0; i < numbers.length; i++) {
@@ -187,16 +187,17 @@ export default function Home() {
             <div className={styles.headerContainer}>
                 <div className={styles.headerLeft}></div>
                 <div className={styles.headerCenter}>
-                    <img className={styles.cupcake} src='images/Sherlock.png'></img>
+                    <img className={styles.headerIcon} src='images/Sherlock2.png'></img>
                     <h1 className={styles.headline}>
                         Pot<span className={styles.spanLetter}>ra</span>ga{" "}
                         <span className={styles.spanLetter3}>za</span> pita
                         <span className={styles.spanLetter2}>nj</span>ima!
                     </h1>
-                    <img className={styles.cupcake} src='images/Sherlock.png'></img>
+                    <img className={styles.headerIcon} src='images/Sherlock.png'></img>
                 </div>
                 <div className={styles.headerRight}></div>
             </div>
+            <div className={styles.headerYear}>2026</div>
             <div className={styles.grid}>
                 {numbers.map((n) => (
                     <Number
