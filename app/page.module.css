@@ -23,7 +23,7 @@
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    width: 40%;
+    width: 1500px;
     height: 30%;
     background-color: orangered;
     font-size: 3rem;
@@ -338,13 +338,27 @@
 }
 
 /***********************************************************PODESAVANJA ZA RAZNE SIRINE EKRANA************************************************************************/
-@media(max-width: 900px) {
-    .headline {
-        font-size: 3rem;
+@media(max-width: 1600px) {
+    .popUpWindow {
+        width: 800px;
     }
 
     .grid {
         grid-template-columns: repeat(3, calc(33.33333% - 2rem));
+    }
+
+    .imageNumber {
+        font-size: 10vw;
+    }
+}
+
+@media(max-width: 900px) {
+    .popUpWindow {
+        width: 90%;
+    }
+
+    .headline {
+        font-size: 3rem;
     }
 
     .imageNumber {
@@ -363,19 +377,18 @@
     }
 
     .popUpWindow {
-        width: 70%;
-        height: 40%;
-        font-size: 1rem;
+        /* height: 40%; */
+        font-size: 2rem;
     }
 
     .answer {
-        font-size: 1rem;
+        font-size: 2rem;
     }
 
     .button {
         padding: 0.2rem;
         border-radius: 5px;
-        width: 30%;
+        /* width: 30%; */
     }
 
     .headerContainer {
@@ -393,28 +406,9 @@
         font-size: 2.5rem;
     }
 
-    .infoFirst, .infoSecound, .infoThird {
-        width: 15rem;
-        font-size: 1.5rem;
-    }
-}
-
-@media(max-width: 400px) {
-    .popUpWindow {
-        width: 85%;
-        height: 30%
-    }
-
-    .answer {
-        font-size: 0.8rem;
-    }
-
-    .button {
-        font-size: 0.8rem;
-    }
-
-    .headline {
-        font-size: 1.5rem;
+    .headerIcon {
+        width: 7rem;
+        height: 7rem;
     }
 
     .grid {
@@ -429,4 +423,30 @@
     .hiddenAnswer {
         font-size: 10vw;
     }
+
+    .infoFirst, .infoSecound, .infoThird {
+        width: 15rem;
+        font-size: 1.5rem;
+    }
+}
+
+@media(max-width: 400px) {
+    /* .popUpWindow {
+        width: 85%;
+        height: 30%
+    } */
+
+    .answer {
+        /* font-size: 0.8rem; */
+    }
+
+    .button {
+        /* font-size: 0.8rem; */
+    }
+
+    .headline {
+        font-size: 1.5rem;
+    }
+
+    
 }
