@@ -216,15 +216,6 @@ export default function Home() {
                     Reset
                 </div>
                 <p className={styles.dummyText}> {dummy}</p>
-                {/* <div className={styles.infoButtonContainer}>
-                    <input type="checkbox" id="infoControl" className={styles.checkboxHidden} />
-                    <label className={styles.labelForCheckbox} htmlFor="infoControl">
-                        <div className={styles.infoButton}>Info</div>
-                        <p className={styles.infoFirst}>Klikni na broj!</p>
-                        <p className={styles.infoSecound}>Odgovori tačno!</p>
-                        <p className={styles.infoThird}>Zaradi slatkiš!</p>
-                    </label>
-                </div> */}
             </div>
         </div>
     );
